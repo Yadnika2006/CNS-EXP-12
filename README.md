@@ -1,5 +1,5 @@
 # Cryptography Lab Experiments
-# Vaidehi Patil TE AIDS 124A8082
+# Yadnika Patil TE AIDS 124A8083
 This repository contains the implementation and output of cryptography laboratory experiments performed using Python and PyCryptodome.
 
 ## Experiments Included
